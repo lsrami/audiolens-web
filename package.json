@@ -1,0 +1,24 @@
+{
+  "name": "audiolens-web",
+  "version": "0.2.0",
+  "description": "AudioLens Web — standalone audio inspection service: waveform, spectrogram, multichannel tracks, playback, file browsing and text preview. Port of dsh-audiolens (upstream SimZhou/vscode-audiolens, Apache-2.0).",
+  "type": "module",
+  "bin": {
+    "audiolens-web": "lib/serve.mjs"
+  },
+  "files": [
+    "lib",
+    "skill",
+    "locale",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "node scripts/build-client.mjs",
+    "test": "node --test test/adapter.test.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  },
+  "license": "Apache-2.0"
+}
